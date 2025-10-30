@@ -1,0 +1,72 @@
+html, body{
+    margin: 0;
+    height: 100%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 10pt;
+}
+:focus{
+    outline: none;
+}
+section{
+    height: 100%;
+    overflow: auto;
+    background: linear-gradient(135deg , rgb(130, 36, 213), dodgerblue, rgb(130, 36, 213));
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+section .leftpanel{
+    width: 400px;
+}
+section .rightpanel{
+    background: white;
+    color: rgb(113, 36, 213);
+    width: 350px;
+    height: 350px;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+section .leftpanel h1{
+    font-size: 40pt;
+}
+section .leftpanel p{
+    font-size: 15pt;
+}
+section .rightpanel .caption{
+    margin-top: 10px;
+}
+section .rightpanel input{
+    height: 35px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 4px;
+}
+section .rightpanel .fpassword{
+    margin-top: 5px;
+    text-align: right;
+}
+section .rightpanel .fpassword span, section .rightpanel .signup span{
+    color: dodgerblue;
+    cursor: pointer;
+}
+section .rightpanel .fpassword span:hover, section .rightpanel .signup span:hover{
+    color:blue;
+}
+section .rightpanel button{
+    height: 40px;
+    border: none;
+    border-radius: 4px;
+    background: dodgerblue;
+    cursor: pointer;
+    color: white;
+    margin-top: 10px;
+}
+section .rightpanel button:hover{
+    background: blue;
+}
+section .rightpanel .signup{
+    margin-top: 30px;
+}
